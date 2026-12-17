@@ -1,0 +1,79 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box00;
+}
+
+body {
+    display: flex;
+    background-color: #f1f1f1;
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    min-height: 100vh;
+    justify-content: center;
+}
+
+main {
+    width: 90%;
+    /*height: auto;background-color: green;*/
+}
+
+.parent {
+    width: 250px;
+    height: 250px;
+    /*background-color: red;*/
+    position: relative;
+    text-align: center;
+    line-height: 120px;
+}
+
+.box-1{
+    width: 120px;
+    height: 120px;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 7px;
+    box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+}
+.box-2{
+     width: 120px;
+    height: 120px;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 7px;
+    box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+}
+.box-3{
+     width: 120px;
+    height: 120px;
+    background-color: black;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 7px;
+    box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+}
+.box-4{
+     width: 120px;
+    height: 120px;
+    background-color: black;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-radius: 7px;
+    box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 2px 1px 5px 0px rgba(0,0,0,0.75);
+}
